@@ -1,0 +1,203 @@
+{
+  "overview": {
+    "total_complaints": 10000,
+    "assigned_complaints": 10000,
+    "unassigned_complaints": 0
+  },
+  "products": [
+    {
+      "product": "Debt collection",
+      "count": 2300
+    },
+    {
+      "product": "Credit reporting, credit repair services, or other personal consumer reports",
+      "count": 1834
+    },
+    {
+      "product": "Mortgage",
+      "count": 1525
+    },
+    {
+      "product": "Credit reporting",
+      "count": 1118
+    },
+    {
+      "product": "Credit card",
+      "count": 645
+    },
+    {
+      "product": "Student loan",
+      "count": 607
+    },
+    {
+      "product": "Bank account or service",
+      "count": 489
+    },
+    {
+      "product": "Credit card or prepaid card",
+      "count": 395
+    },
+    {
+      "product": "Consumer Loan",
+      "count": 318
+    },
+    {
+      "product": "Checking or savings account",
+      "count": 251
+    },
+    {
+      "product": "Vehicle loan or lease",
+      "count": 132
+    },
+    {
+      "product": "Money transfer, virtual currency, or money service",
+      "count": 131
+    },
+    {
+      "product": "Payday loan, title loan, or personal loan",
+      "count": 96
+    },
+    {
+      "product": "Money transfers",
+      "count": 53
+    },
+    {
+      "product": "Prepaid card",
+      "count": 50
+    },
+    {
+      "product": "Payday loan",
+      "count": 47
+    },
+    {
+      "product": "Other financial service",
+      "count": 9
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 4,
+      "name": "Credit Reporting Problems",
+      "description": "Complaints involving credit reports, inaccurate information, and credit reporting agencies.",
+      "keywords": [
+        "credit report",
+        "equifax",
+        "experian",
+        "inquiries",
+        "reporting"
+      ],
+      "count": 2731
+    },
+    {
+      "cluster_id": 0,
+      "name": "Banking and Credit Card Issues",
+      "description": "Complaints involving bank accounts, credit cards, balances, and payments.",
+      "keywords": [
+        "account",
+        "card",
+        "bank",
+        "balance",
+        "payment"
+      ],
+      "count": 2590
+    },
+    {
+      "cluster_id": 5,
+      "name": "Loan and Mortgage Payments",
+      "description": "Complaints involving loan payments, mortgages, interest, and late payments.",
+      "keywords": [
+        "loan",
+        "payment",
+        "mortgage",
+        "interest",
+        "late"
+      ],
+      "count": 2559
+    },
+    {
+      "cluster_id": 1,
+      "name": "Debt Collection",
+      "description": "Complaints involving debt collection agencies and disputed debts.",
+      "keywords": [
+        "debt",
+        "collection",
+        "agency",
+        "owe",
+        "letter"
+      ],
+      "count": 1225
+    },
+    {
+      "cluster_id": 3,
+      "name": "Debt Collection Calls",
+      "description": "Complaints involving repeated collection calls and telephone communication.",
+      "keywords": [
+        "call",
+        "phone",
+        "calling",
+        "times",
+        "stop"
+      ],
+      "count": 671
+    },
+    {
+      "cluster_id": 2,
+      "name": "Wells Fargo-Related Complaints",
+      "description": "A cluster containing recurring references to Wells Fargo alongside loan, mortgage, and banking terms.",
+      "keywords": [
+        "wells fargo",
+        "loan",
+        "account",
+        "mortgage",
+        "bank"
+      ],
+      "count": 224
+    }
+  ],
+  "issues": [
+    {
+      "issue": "Incorrect information on your report",
+      "count": 856
+    },
+    {
+      "issue": "Incorrect information on credit report",
+      "count": 757
+    },
+    {
+      "issue": "Cont'd attempts collect debt not owed",
+      "count": 595
+    },
+    {
+      "issue": "Loan servicing, payments, escrow account",
+      "count": 495
+    },
+    {
+      "issue": "Problem with a credit reporting company's investigation into an existing problem",
+      "count": 490
+    },
+    {
+      "issue": "Improper use of your report",
+      "count": 395
+    },
+    {
+      "issue": "Attempts to collect debt not owed",
+      "count": 390
+    },
+    {
+      "issue": "Loan modification,collection,foreclosure",
+      "count": 363
+    },
+    {
+      "issue": "Communication tactics",
+      "count": 295
+    },
+    {
+      "issue": "Dealing with my lender or servicer",
+      "count": 287
+    }
+  ],
+  "period": {
+    "start": "2015-03-19",
+    "end": "2018-04-30"
+  }
+}
